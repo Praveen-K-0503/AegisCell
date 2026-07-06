@@ -1,0 +1,34 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Node dependencies
+node_modules/
+dashboard/node_modules/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local config & IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Telemetry / temp outputs & Raw datasets
+datasets/
+outputs/
+*.log
